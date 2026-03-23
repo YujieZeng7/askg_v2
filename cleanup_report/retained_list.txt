@@ -1,0 +1,14 @@
+.gitignore
+LICENSE
+README.md
+UPDATE.md
+pyproject.toml
+atlas_rag/
+neo4j_scripts/
+EvaluateFactuality/
+EvaluateKGC/ (代码保留，数据外置)
+EvaluateGeneralTask/ (运行所需主体保留，文档/测试已裁剪)
+example/ (保留轻量示例数据、脚本和说明)
+atlas_mutihopqa.py
+visualize_entity_event.py
+cleanup_report/
