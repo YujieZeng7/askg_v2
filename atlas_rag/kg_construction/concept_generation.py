@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from tqdm import tqdm
 import random
 import logging
@@ -284,5 +286,3 @@ def generate_concept(model: LLMGenerator,
 
     return 
     
-
-

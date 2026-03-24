@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import networkx as nx
 import numpy as np
 from collections import Counter

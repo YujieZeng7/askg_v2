@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from typing import Dict
 import numpy as np
 from atlas_rag.vectorstore.embedding_model import BaseEmbeddingModel

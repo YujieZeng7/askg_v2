@@ -1,3 +1,5 @@
+#coding:utf-8
+
 """TextSynth API
 Implementation provided by Fabrice Bellard:
     https://github.com/EleutherAI/lm-evaluation-harness/issues/295

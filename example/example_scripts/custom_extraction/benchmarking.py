@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from configparser import ConfigParser
 from openai import OpenAI
 from atlas_rag.retriever import HippoRAG2Retriever, TogRetriever, HippoRAGRetriever

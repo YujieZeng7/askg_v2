@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from functools import partial
 from typing import TYPE_CHECKING, Iterable, Optional, Union
 

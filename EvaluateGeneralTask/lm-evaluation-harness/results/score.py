@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import json
 with open("FILE_PATH.json", 'r') as f:
     result = json.load(f)["results"]
@@ -31,4 +33,3 @@ for name, score in result.items():
 # mean
 mean_score = sum(score_list) / len(score_list)
 print(mean_score*100)
-

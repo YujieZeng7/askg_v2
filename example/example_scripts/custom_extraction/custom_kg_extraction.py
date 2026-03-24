@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from atlas_rag.kg_construction.triple_extraction import KnowledgeGraphExtractor
 from atlas_rag.kg_construction.triple_config import ProcessingConfig
 from atlas_rag.llm_generator import LLMGenerator

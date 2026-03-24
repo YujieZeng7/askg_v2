@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from abc import ABC, abstractmethod
 from typing import List, Tuple
 
@@ -24,4 +26,3 @@ class BasePassageRetriever(BaseRetriever):
     @abstractmethod
     def retrieve(self, query, topk=5, **kwargs) -> Tuple[List[str], List[str]]:
         raise NotImplementedError("This method should be overridden by subclasses.")
-

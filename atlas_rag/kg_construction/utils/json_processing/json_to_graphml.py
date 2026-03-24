@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import networkx as nx
 import json
 from tqdm import tqdm
@@ -165,5 +167,4 @@ def process_kg_data(input_passage_dir, input_triple_dir, output_dir, keyword):
     print(f"Graph density: {nx.density(g)}")
     with open(output_path, 'wb') as f:
         nx.write_graphml(g, f, infer_numeric_types=True)
-
-
+    

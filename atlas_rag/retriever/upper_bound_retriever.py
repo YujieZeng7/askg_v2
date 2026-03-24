@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from atlas_rag.retriever.base import BasePassageRetriever
 import random
 class UpperBoundRetriever(BasePassageRetriever):

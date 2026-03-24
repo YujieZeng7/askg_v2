@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from . import (
     anthropic_llms,
     api_models,

@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import numpy as np
 from itertools import chain
 from rouge_score import rouge_scorer

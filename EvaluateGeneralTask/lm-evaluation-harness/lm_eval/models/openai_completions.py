@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import os
 from functools import cached_property
 from operator import itemgetter

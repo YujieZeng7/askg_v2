@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import argparse
 import pandas as pd
 from time import sleep
@@ -327,7 +329,3 @@ if __name__ =='__main__':
 
     result=run(data,args.model,args.method,args.num_cons, args.url)
     print_saveresult(data,result,args.method,args.model)
-
-
-
-    

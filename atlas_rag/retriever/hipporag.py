@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from tqdm import tqdm
 import networkx as nx
 import numpy as np

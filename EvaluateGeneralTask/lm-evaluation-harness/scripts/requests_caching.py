@@ -1,3 +1,5 @@
+#coding:utf-8
+
 """
 Usage:
    python requests_caching.py --tasks=comma,separated,list,of,tasks --cache_requests=<true|refresh|delete]>

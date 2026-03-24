@@ -1,3 +1,5 @@
+#coding:utf-8
+
 TRIPLE_INSTRUCTIONS = {
     "en":{
         "system": "You are a helpful assistant who always response in a valid array of JSON objects without any explanation",

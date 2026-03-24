@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import time
 import uvicorn
 from fastapi import FastAPI, HTTPException, Response

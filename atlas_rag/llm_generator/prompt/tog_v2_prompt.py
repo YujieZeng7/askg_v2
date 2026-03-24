@@ -1,3 +1,5 @@
+#coding:utf-8
+
 TOPIC_PRUNE_PROMPT = """
 Given the question: "%s"
 And the following topic entities derived from the knowledge graph:

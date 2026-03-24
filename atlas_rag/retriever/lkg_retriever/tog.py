@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from neo4j import GraphDatabase
 import faiss
 import numpy as np

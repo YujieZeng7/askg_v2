@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import faiss
 from neo4j import Driver
 import time

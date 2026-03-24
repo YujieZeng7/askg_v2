@@ -1,3 +1,5 @@
+#coding:utf-8
+
 """
 Iteratively runs gnu sort on each bucket, uses up to 8 cores.
 

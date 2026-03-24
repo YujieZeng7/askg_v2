@@ -14,6 +14,33 @@
 3. 准备 OpenAI 兼容服务或本地模型
 4. 用 `example/example_data/Dulce.json` 作为输入，参考根 `README.md` 的 KG 构建流程执行
 
+## 一键 Demo
+- 根目录提供了 `run_demo.py`，会直接使用仓库内置的 `example/example_data/Dulce.json` 跑通最小 KG 构建流程，并额外生成 GraphML 可视化 HTML。
+- 先启动一个 OpenAI 兼容接口，例如本地 `vllm`：`vllm serve Qwen/Qwen2.5-7B-Instruct --port 8135 --max-model-len 8192`
+- 然后执行：
+
+```bash
+python run_demo.py \
+  --base-url http://xxxxxxxxx/v1 \
+  --api-key EMPTY \
+  --model Qwen/Qwen2.5-7B-Instruct
+```
+
+- 也可以改用环境变量：
+
+```bash
+export OPENAI_BASE_URL=http://xxxxxxxxx/v1
+export OPENAI_API_KEY=EMPTY
+export MODEL_NAME=Qwen/Qwen2.5-7B-Instruct
+python run_demo.py
+```
+
+- 默认输出：
+  - 图谱产物：`import/Dulce_demo/`
+  - GraphML：`import/Dulce_demo/kg_graphml/Dulce_graph.graphml`
+  - HTML 可视化：`dulce_demo.html`
+- 查看参数：`python run_demo.py --help`
+
 ## 不再内置的数据
 - `EvaluateKGC/SchemaQuality/data/`
 - `example/example_scripts/custom_extraction/custom_benchmark/qa_data/`

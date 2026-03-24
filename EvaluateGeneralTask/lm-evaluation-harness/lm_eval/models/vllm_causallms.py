@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import copy
 from importlib.metadata import version
 from importlib.util import find_spec

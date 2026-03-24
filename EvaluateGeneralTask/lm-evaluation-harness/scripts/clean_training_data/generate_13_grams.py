@@ -1,3 +1,5 @@
+#coding:utf-8
+
 """
 Outputs all 13-grams found in The Pile.
 

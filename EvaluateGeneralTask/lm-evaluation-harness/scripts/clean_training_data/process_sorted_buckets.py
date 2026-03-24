@@ -1,3 +1,5 @@
+#coding:utf-8
+
 """
 Processes each sorted bucket, creating a new file listing all ngrams that matched more then 10
 unique documents with their unique document counts. Uses multiprocessing and very little memory

@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import json
 from importlib.util import find_spec
 from pathlib import Path

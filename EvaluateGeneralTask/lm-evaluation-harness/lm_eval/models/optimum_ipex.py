@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from importlib.util import find_spec
 
 from lm_eval import utils

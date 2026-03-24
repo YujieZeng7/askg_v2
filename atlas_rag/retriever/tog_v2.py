@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import numpy as np
 from atlas_rag.vectorstore.embedding_model import BaseEmbeddingModel
 from atlas_rag.llm_generator.llm_generator import LLMGenerator

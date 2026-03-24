@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from abc import ABC, abstractmethod
 from typing import List, Dict, Any, Optional, Union
 from dataclasses import dataclass, field

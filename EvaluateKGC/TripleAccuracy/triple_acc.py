@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import json  
 import random  
 from tenacity import retry,stop_after_attempt,stop_after_delay,wait_fixed

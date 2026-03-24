@@ -1,3 +1,5 @@
+#coding:utf-8
+
 filter_fact_json_schema = {
     "type": "object",
     "properties": {

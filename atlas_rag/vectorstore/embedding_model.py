@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from sentence_transformers import SentenceTransformer
 from transformers import AutoModel
 import torch.nn.functional as F

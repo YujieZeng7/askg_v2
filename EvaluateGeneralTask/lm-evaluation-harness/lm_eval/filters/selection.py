@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from collections import Counter
 
 from lm_eval.api.filter import Filter

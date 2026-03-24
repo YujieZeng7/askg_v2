@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from atlas_rag.llm_generator import LLMGenerator
 from atlas_rag.retriever.base import BaseEdgeRetriever, BasePassageRetriever
 from typing import Union

@@ -1,3 +1,5 @@
+#coding:utf-8
+
 from difflib import get_close_matches
 from logging import Logger
 import faiss

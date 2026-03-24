@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+#coding:utf-8
+
 """
 Knowledge Graph Extraction Pipeline
 Extracts entities, relations, and events from text data using transformer models.

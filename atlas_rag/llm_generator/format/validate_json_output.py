@@ -1,3 +1,5 @@
+#coding:utf-8
+
 import json
 from typing import List, Any
 import json_repair
@@ -131,4 +133,3 @@ def fix_lkg_keywords(data: str, **kwargs) -> dict:
     collect_strings(data.get("keywords", []))
     
     return {"keywords": processed_keywords}
-
